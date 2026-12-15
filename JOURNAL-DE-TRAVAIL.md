@@ -37,7 +37,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | ETU004634             |                   | termine |                       |
 | 1     | Table `categorie`, menu issu de la base                           | ETU004738             |                   | termine |                       |
 | 2     | Table `produit`, liste des produits d'une catégorie               | ETU004738             |                   | termine |                       |
-| 3     | Fiche produit                                                     |                       |                   |         |                       |
+| 3     | Fiche produit                                                     | ETU004634             |                   | termine |                       |
 | 4     | Backoffice : ajout et liste                                       |                       |                   |         |                       |
 | 5     | Backoffice : modification                                         |                       |                   |         |                       |
 | 6     | Backoffice : suppression, photos multiples                        |                       |                   |         |                       |
@@ -49,12 +49,12 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 Une entrée par séance de travail et par personne. Écrire l'entrée au moment du travail.
 
-| Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
-|---|---|---|---|---|---|---|---|---|
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
-| | | | | | | | | |
-| | | | | | | | | |
+| Date                 | Début | Fin   | Auteur     | Étape | Travail réalisé                                                        | Fichiers touchés                                                              | Commit(s) | Résultat (OK, partiel, bloqué) |
+| -------------------- | ----- | ----- | ---------- | ----- | ---------------------------------------------------------------------- | ----------------------------------------------------------------------------- | --------- | ------------------------------ |
+| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1     | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK                             |
+|                      |       |       |            |       |                                                                        |                                                                               |           |                                |
+|                      |       |       |            |       |                                                                        |                                                                               |           |                                |
+|                      |       |       |            |       |                                                                        |                                                                               |           |                                |
 
 ---
 
@@ -66,21 +66,26 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
+- **Date et heure :** 15h30
+- **Auteur :** Ezekiel ANDRIAMIHARISOA
+- **Outil et modèle :** Google AI
+- **Étape concernée :** creation base 
 - **Objectif visé :**
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+Rappel moi l'utilisation de SQLite
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
 
-> ...
+>Une fois dans l'invite `sqlite>`, les commandes commençant par un point servent à gérer l'outil (sans point-virgule à la fin) : [[1](https://www.youtube.com/watch?v=N6ma1TOwKOQ)]
+
+- `.tables` : Afficher la liste des tables existantes.
+- `.schema nom_table` : Voir la structure SQL d'une table.
+- `.mode column` et `.headers on` : Améliorer l'affichage des résultats sous forme de tableau lisible.
+- `.quit` : Quitter SQLite et revenir au terminal. [[1](https://www.youtube.com/watch?v=N6ma1TOwKOQ)]
 
 **Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
 
@@ -100,6 +105,7 @@ Un bloc par prompt. Copier le modèle.
 **Prompt envoyé :**
 
 ```text
+
 ```
 
 **Réponse de l'IA (résumé) :**
