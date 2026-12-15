@@ -8,14 +8,14 @@
 
 ## 1. Identification
 
-| Champ                                                   | Valeur      |
-| ------------------------------------------------------- | ----------- |
-| Promotion / groupe                                      | P19         |
-| Date du TD                                              | 15/12/26    |
-| Dépôt Git (URL)                                         | https://github.com/Tsilaviina/ecommerce-20261215 |
-| Branche rendue                                          | `main`      |
-| Dernier commit rendu (hash)                             |             |
-| Lien vers le dépôt public ou accès donné à l'enseignant |             |
+| Champ                                                   | Valeur                                               |
+| ------------------------------------------------------- | ---------------------------------------------------- |
+| Promotion / groupe                                      | P19                                                  |
+| Date du TD                                              | 15/12/26                                             |
+| Dépôt Git (URL)                                         | https://github.com/Tsilaviina/ecommerce-20261215     |
+| Branche rendue                                          | `main`                                               |
+| Dernier commit rendu (hash)                             |                                                      |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/Tsilaviina/ecommerce-20261215.git |
 
 ### Membres du groupe
 
